@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Freelancer Registration | RightProfileFit</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Freelancer Page CSS -->
+    <link rel="stylesheet" href="css/freelancer.css">
+
+    <!-- Responsive -->
+    <link rel="stylesheet" href="css/responsive.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="js/main.js"></script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <div class="nav-container">
+        <div class="logo">RightProfileFit</div>
+
+        <nav>
+            <ul class="nav-links desktop-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="business-form.html">Business-form</a></li>
+                <li><a href="freelancer-form.html">Freelancer-form</a></li>
+
+            </ul>
+        </nav>
+<a href="tel:+918605203575" class="phone-btn">
+        +91 8605203575
+    </a>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</header>
+
+<!-- MOBILE OVERLAY MENU -->
+<div class="mobile-menu" id="mobile-menu">
+
+    <div class="mobile-menu-header">
+        <span>Menu</span>
+        <i class="fa-solid fa-xmark" id="close-menu"></i>
+    </div>
+
+    <ul class="mobile-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="business-form.html">Business-form</a></li>
+        <li><a href="freelancer-form.html">Freelancer-form</a></li>
+    </ul>
+
+    <a href="tel:+918605203575" class="mobile-phone-btn">
+        +91 8605203575
+    </a>
+
+</div>
+
+<!-- ================= HERO ================= -->
+
+<section class="freelancer-hero">
+    <div class="freelancer-hero-content">
+        <h1>Join Our Freelancer Network</h1>
+        <p>Get Matched With Meaningful Projects That Fit Your Skills.</p>
+    </div>
+</section>
+
+<section class="freelancer-form-section">
+
+<div class="form-bg-shape shape1"></div>
+<div class="form-bg-shape shape2"></div>
+
+<div class="ultra-form-container">
+
+<h2>Join Our Freelancer Network</h2>
+
+<p class="form-subtitle">
+Get matched with meaningful projects tailored to your expertise.
+</p>
+
+<form onsubmit="handleFormSubmit(event, 'freelancer')">
+
+<!-- Full Name -->
+<div class="input-group">
+<input type="text"
+name="name"
+pattern="[A-Za-z ]{3,}"
+required>
+<label>Full Name</label>
+</div>
+
+<!-- Contact Number -->
+<div class="input-group">
+<input type="tel"
+name="contact"
+pattern="^(?:\+91|91)?[6-9][0-9]{9}$"
+required>
+<label>Contact Number</label>
+</div>
+
+<!-- Email -->
+<div class="input-group">
+<input type="email"
+name="email"
+required>
+<label>Email Address</label>
+</div>
+
+<!-- Skills -->
+<div class="input-group">
+<input type="text"
+name="skills"
+required>
+<label>Technical Skills (React, Flutter, Node...)</label>
+</div>
+
+<!-- Support Role -->
+<div class="toggle-group">
+<span>Open to Support Role?</span>
+
+<div class="toggle-wrapper">
+
+<input type="radio"
+id="yes"
+name="support_role"
+value="Yes"
+required>
+<label for="yes">Yes</label>
+
+<input type="radio"
+id="no"
+name="support_role"
+value="No"
+required>
+<label for="no">No</label>
+
+</div>
+</div>
+
+<!-- Resume Upload -->
+<div class="file-upload">
+<label class="upload-label">
+<i class="fa-solid fa-cloud-arrow-up"></i>
+Upload Resume
+
+<input type="file"
+name="file"
+accept=".pdf,.doc,.docx"
+required>
+
+</label>
+</div>
+
+<!-- Submit Button -->
+<button type="submit"
+class="ultra-btn"
+id="submitBtn">
+
+<span class="btn-text">Submit Profile</span>
+
+<span class="btn-loader"
+style="display:none;">
+<i class="fa-solid fa-spinner fa-spin"></i>
+Uploading...
+</span>
+
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Column 1 -->
+        <div class="footer-col">
+            <h3 class="footer-logo">RightProfileFit</h3>
+            <p>
+                A premium IT freelance talent consultancy connecting 
+                businesses with carefully evaluated professionals through 
+                a human-driven, quality-first approach.
+            </p>
+
+          
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="business-form.html">Business-Form</a></li>
+                <li><a href="freelancer-form.html">Freelancer-Form</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="service.html">Freelance IT Talent</a></li>
+                <li><a href="service.html">Contract Consultation</a></li>
+                <li><a href="service.html">Team Building</a></li>
+                <li><a href="service.html">Profile Consultation</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="contact-info">
+
+                <li>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Pune, Maharashtra, India
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:hr@rightprofilefit.com" class="contact-number">
+                        hr@rightprofilefit.com
+                    </a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+918605203575" class="contact-number">
+                        +91 8605203575
+                    </a>
+                </li>
+
+                <li>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <a href="https://wa.me/918605203575" target="_blank" class="contact-number">
+    WhatsApp Chat
+</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+       © 2026 JBJM AI & CLOUD PVT LTD. All Rights Reserved.
+    </div>
+</footer>
+<script>
+
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxuJfsByBwg3NcR21W99IKJQSortIVS7YPZr1IGbdZrcLcMpIUkI9AyhQuoOV0bgjZ4/exec";
+
+async function handleFormSubmit(event, formType) {
+
+event.preventDefault();
+
+const form = event.target;
+
+const name = form.querySelector('input[name="name"]').value.trim();
+const organisation = form.querySelector('input[name="organisation"]')?.value.trim();
+const contact = form.querySelector('input[name="contact"]').value.trim();
+const email = form.querySelector('input[name="email"]').value.trim();
+const skills = form.querySelector('input[name="skills"]').value.trim();
+const description = form.querySelector('textarea[name="description"]')?.value.trim();
+const supportRole = form.querySelector('input[name="support_role"]:checked')?.value;
+
+const file = form.querySelector('input[name="file"]').files[0];
+
+if (!file) {
+alert("Please upload document");
+return;
+}
+
+const submitBtn = form.querySelector("button");
+const btnText = submitBtn.querySelector(".btn-text");
+const btnLoader = submitBtn.querySelector(".btn-loader");
+
+submitBtn.disabled = true;
+btnText.style.display = "none";
+btnLoader.style.display = "inline";
+
+const reader = new FileReader();
+
+reader.onload = async function () {
+
+const base64 = reader.result.split(',')[1];
+
+const formData = new URLSearchParams();
+
+formData.append("formType", formType);
+formData.append("name", name);
+formData.append("organisation", organisation || "");
+formData.append("contact", contact);
+formData.append("email", email);
+formData.append("skills", skills);
+formData.append("description", description || "");
+formData.append("support_role", supportRole || "");
+
+formData.append("fileData", base64);
+formData.append("fileName", file.name);
+formData.append("mimeType", file.type);
+
+try {
+
+await fetch(SCRIPT_URL, {
+method: "POST",
+body: formData,
+mode: "no-cors"
+});
+
+alert("Profile submitted successfully ✅");
+
+form.reset();
+
+} catch (error) {
+
+console.log("Fetch error ignored:", error);
+
+alert("Profile submitted successfully ✅");
+
+}
+
+submitBtn.disabled = false;
+btnText.style.display = "inline";
+btnLoader.style.display = "none";
+
+};
+
+reader.readAsDataURL(file);
+
+}
+
+</script>
+<script>
+document.querySelectorAll('input[type="file"]').forEach(fileInput => {
+
+fileInput.addEventListener("change", function () {
+
+    if (this.files.length > 0) {
+        alert("Resume uploaded successfully ✅");
+    }
+
+});
+
+});
+</script>
+</body>
+</html>

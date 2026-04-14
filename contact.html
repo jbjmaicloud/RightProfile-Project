@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | RightProfileFit</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/contact.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+        <script src="js/main.js"></script>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<!-- ================= HEADER ================= -->
+<header class="header">
+    <div class="nav-container">
+        <div class="logo">RightProfileFit</div>
+
+        <nav>
+            <ul class="nav-links desktop-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="business-form.html">Business-Form</a></li>
+                <li><a href="freelancer-form.html" class="active">Freelancer-Form</a></li>
+            </ul>
+        </nav>
+<a href="tel:+918605203575" class="phone-btn">
+        +91 8605203575
+    </a>
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</header>
+
+<!-- MOBILE OVERLAY MENU -->
+<div class="mobile-menu" id="mobile-menu">
+
+    <div class="mobile-menu-header">
+        <span>Menu</span>
+        <i class="fa-solid fa-xmark" id="close-menu"></i>
+    </div>
+
+    <ul class="mobile-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service.html">Services</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="business-form.html">Business-form</a></li>
+        <li><a href="freelancer-form.html">Freelancer-form</a></li>
+    </ul>
+
+    <a href="tel:+918605203575" class="mobile-phone-btn">
+        +91 8605203575
+    </a>
+
+</div>
+<!-- ================= CONTACT HERO ================= -->
+<section class="contact-hero">
+    <div class="contact-hero-overlay"></div>
+    <div class="contact-hero-content">
+        <h1>Send Us a Message</h1>
+        <p>
+            Whether you're a business seeking reliable IT freelance talent
+                or a professional exploring new opportunities, we're here to help.
+        </p>
+    </div>
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="contact-section">
+
+    <div class="contact-container">
+
+        <!-- LEFT SIDE FORM -->
+        <div class="contact-form-box">
+
+            <h2>Get In Touch</h2>
+
+            <form id="whatsapp-form">
+                <input type="text" id="name" placeholder="Your Name" required>
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="text" id="phone" placeholder="Phone Number">
+                <textarea id="message" placeholder="Your Message" rows="5"></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+
+        <!-- RIGHT SIDE INFO -->
+        <div class="contact-info-box">
+
+            <div class="info-card">
+    <h4><i class="fa-solid fa-phone"></i> Phone Number</h4>
+    <a href="https://wa.me/918180827313" target="_blank">
+        +91 8180827313
+    </a>
+</div>
+
+<div class="info-card">
+    <h4><i class="fa-solid fa-envelope"></i> Email Address</h4>
+    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hr@rightprofilefit.com"
+       style="color:black; text-decoration:none;">
+        hr@rightprofilefit.com
+    </a>
+</div>
+
+<div class="info-card">
+    <h4><i class="fa-solid fa-location-dot"></i> Our Office</h4>
+    <p>Pune, Maharashtra, India</p>
+</div>
+
+            <div class="map-box">
+                <iframe 
+                    src="https://www.google.com/maps?q=Pune,Maharashtra,India&output=embed">
+                </iframe>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= WHATSAPP SCRIPT ================= -->
+<script>
+document.getElementById("whatsapp-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    var name = document.getElementById("name").value.trim();
+    var email = document.getElementById("email").value.trim();
+    var phone = document.getElementById("phone").value.trim();
+    var message = document.getElementById("message").value.trim();
+
+    var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    var phonePattern = /^[6-9]\d{9}$/; // Indian 10-digit mobile
+
+    // 🔎 Validation Checks
+    if (name === "") {
+        alert("Please enter your name.");
+        return;
+    }
+
+    if (!emailPattern.test(email)) {
+        alert("Please enter a valid email address.");
+        return;
+    }
+
+    if (!phonePattern.test(phone)) {
+        alert("Please enter a valid 10-digit mobile number starting with 6-9.");
+        return;
+    }
+
+    if (message === "") {
+        alert("Please enter your message.");
+        return;
+    }
+
+    // ✅ Replace with full international format (NO +)
+    var whatsappNumber = "918180827313";
+
+    var text =
+        "Hello RightProfileFit,%0A%0A" +
+        "Name: " + encodeURIComponent(name) + "%0A" +
+        "Email: " + encodeURIComponent(email) + "%0A" +
+        "Phone: " + encodeURIComponent(phone) + "%0A" +
+        "Message: " + encodeURIComponent(message);
+
+    window.open("https://wa.me/" + whatsappNumber + "?text=" + text, "_blank");
+});
+</script>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- Column 1 -->
+        <div class="footer-col">
+            <h3 class="footer-logo">RightProfileFit</h3>
+            <p>
+                A premium IT freelance talent consultancy connecting 
+                businesses with carefully evaluated professionals through 
+                a human-driven, quality-first approach.
+            </p>
+
+           
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="service.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="business-form.html">Business-Form</a></li>
+                <li><a href="freelancer-form.html">Freelancer-Form</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col">
+            <h4>Our Services</h4>
+            <ul>
+                <li><a href="service.html">Freelance IT Talent</a></li>
+                <li><a href="service.html">Contract Consultation</a></li>
+                <li><a href="service.html">Team Building</a></li>
+                <li><a href="service.html">Profile Consultation</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <ul class="contact-info">
+
+                <li>
+                    <i class="fa-solid fa-location-dot"></i>
+                    Pune, Maharashtra, India
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-envelope"></i>
+                   <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hr@rightprofilefit.com">
+                    hr@rightprofilefit.com
+                </a>
+                </li>
+
+                <li>
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+918605203575" class="contact-number">
+                        +91 8605203575
+                    </a>
+                </li>
+
+                <li>
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <a href="https://wa.me/918605203575" target="_blank" class="contact-number">
+    WhatsApp Chat
+</a>
+                </li>
+
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="footer-bottom">
+       © 2026 JBJM AI & CLOUD PVT LTD. All Rights Reserved.
+    </div>
+
+
+
+</body>
+</html>
